@@ -1,0 +1,6 @@
+{
+  "name": "IO Psych Connect",
+  "description": "پلتفرم جامع ارزیابی روانشناسی صنعتی سازمانی، سنجش تناسب شغلی، تحلیل متنی تعارضات و تاب‌آوری کارکنان دانشگاه چمران اهواز",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
